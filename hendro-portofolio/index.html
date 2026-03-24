@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hendro Kartono Bhakti | Portfolio</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Music Player -->
+<div class="music-toggle" id="musicToggle" title="Play Music">
+<i class="fas fa-music"></i>
+</div>
+<div class="music-player" id="musicPlayer">
+<div class="player-content">
+<div class="player-info">
+<i class="fas fa-headphones"></i>
+<span>Lofi Hip Hop</span>
+</div>
+<audio id="audioPlayer" loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+</audio>
+<button class="music-close" id="musicClose"><i class="fas fa-times"></i></button>
+</div>
+</div>
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">Hendro.dev</h2>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-container">
+
+<div class="profile-img-wrapper">
+<img src="images/Profile.jpeg" alt="Hendro Kartono Bhakti" class="profile-img">
+</div>
+
+<div class="hero-text">
+
+<h1>Hendro <span>Kartono Bhakti</span></h1>
+
+<p class="hero-role">Web Developer | Programmer | Informatics Student</p>
+
+<p class="hero-tagline">Mahasiswa Teknik Informatika yang passionate dalam membangun solusi teknologi modern, kreatif dan inovatif.</p>
+
+<div class="hero-buttons">
+<a href="#about" class="btn btn-primary">View Portfolio</a>
+<a href="#contact" class="btn btn-secondary">Contact Me</a>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="section" data-aos="fade-up">
+
+<div class="section-header">
+<h2 class="section-title">About Me</h2>
+<p class="section-subtitle">Get to know me better</p>
+</div>
+
+<div class="about-content">
+<p>
+Saya adalah mahasiswa Teknik Informatika di Institut Teknologi Indonesia dengan minat besar dalam pengembangan web dan pemrograman. Saya memiliki pengalaman dalam membangun berbagai proyek menggunakan teknologi modern seperti HTML, CSS, JavaScript, dan Python. Saya selalu antusias untuk belajar teknologi baru dan berkontribusi dalam proyek yang challenging.
+</p>
+
+<div class="about-stats">
+<div class="stat-item">
+<div class="stat-number">3+</div>
+<div class="stat-label">Projects</div>
+</div>
+<div class="stat-item">
+<div class="stat-number">4+</div>
+<div class="stat-label">Skills</div>
+</div>
+<div class="stat-item">
+<div class="stat-number">2023</div>
+<div class="stat-label">Started</div>
+</div>
+</div>
+</div>
+
+</section>
+
+<section id="education" class="section" data-aos="fade-up">
+
+<div class="section-header">
+<h2 class="section-title">Education</h2>
+<p class="section-subtitle">My educational journey</p>
+</div>
+
+<div class="education-card">
+<h3>S1 Teknik Informatika</h3>
+<p class="university"><i class="fas fa-university"></i> Institut Teknologi Indonesia</p>
+<p class="period"><i class="far fa-calendar"></i> 2023 - Present</p>
+</div>
+
+</section>
+
+<section id="skills" class="section" data-aos="fade-up">
+
+<div class="section-header">
+<h2 class="section-title">Skills</h2>
+<p class="section-subtitle">Technical skills I master</p>
+</div>
+
+<div class="skills-container">
+
+<div class="skill-item">
+<div class="skill-info">
+<span class="skill-name">HTML & CSS</span>
+<span class="skill-percentage">90%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-info">
+<span class="skill-name">JavaScript</span>
+<span class="skill-percentage">85%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-info">
+<span class="skill-name">Python</span>
+<span class="skill-percentage">80%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-info">
+<span class="skill-name">MySQL / Database</span>
+<span class="skill-percentage">75%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress"></div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="section" data-aos="fade-up">
+
+<div class="section-header">
+<h2 class="section-title">Projects</h2>
+<p class="section-subtitle">Some projects I've worked on</p>
+</div>
+
+<div class="projects-grid">
+
+<div class="project-card">
+<div class="project-icon">
+<i class="fab fa-telegram"></i>
+</div>
+<div class="project-content">
+<h3>Chatbot Telegram WarkopBot</h3>
+<p>Bot Telegram untuk pemesanan menu warkop otomatis dengan fitur keranjang belanja dan notifikasi real-time.</p>
+<div class="project-tags">
+<span class="project-tag">Python</span>
+<span class="project-tag">Telegram API</span>
+</div>
+</div>
+</div>
+
+<div class="project-card">
+<div class="project-icon">
+<i class="fas fa-shopping-cart"></i>
+</div>
+<div class="project-content">
+<h3>Sistem Informasi MR.Parts</h3>
+<p>Website sistem pemesanan produk sparepart dengan database MySQL dan panel admin yang lengkap.</p>
+<div class="project-tags">
+<span class="project-tag">HTML/CSS</span>
+<span class="project-tag">JavaScript</span>
+<span class="project-tag">MySQL</span>
+</div>
+</div>
+</div>
+
+<div class="project-card">
+<div class="project-icon">
+<i class="fas fa-pills"></i>
+</div>
+<div class="project-content">
+<h3>Aplikasi Informasi Obat</h3>
+<p>Aplikasi informasi obat menggunakan Android Studio dengan database lokal untuk membantu pengguna mengenali berbagai jenis obat.</p>
+<div class="project-tags">
+<span class="project-tag">Android Studio</span>
+<span class="project-tag">Java</span>
+<span class="project-tag">SQLite</span>
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="section" data-aos="fade-up">
+
+<div class="section-header">
+<h2 class="section-title">Contact</h2>
+<p class="section-subtitle">Let's get connected</p>
+</div>
+
+<div class="contact-container">
+
+<p class="contact-intro">Feel free to reach out for collaborations or just a friendly hello!</p>
+
+<div class="contact-cards">
+
+<a href="https://wa.me/6285716083722" class="contact-card" target="_blank">
+<div class="contact-icon">
+<i class="fab fa-whatsapp"></i>
+</div>
+<div class="contact-info">
+<h4>WhatsApp</h4>
+<p>085716083722</p>
+</div>
+</a>
+
+<a href="mailto:kartonohendro339@gmail.com" class="contact-card" target="_blank">
+<div class="contact-icon">
+<i class="fas fa-envelope"></i>
+</div>
+<div class="contact-info">
+<h4>Email</h4>
+<p>kartonohendro339@gmail.com</p>
+</div>
+</a>
+
+<a href="https://github.com/Hendro1221" class="contact-card" target="_blank">
+<div class="contact-icon">
+<i class="fab fa-github"></i>
+</div>
+<div class="contact-info">
+<h4>GitHub</h4>
+<p>Hendro1221</p>
+</div>
+</a>
+
+<a href="https://linkedin.com/in/hendro-kartono-bhakti" class="contact-card" target="_blank">
+<div class="contact-icon">
+<i class="fab fa-linkedin"></i>
+</div>
+<div class="contact-info">
+<h4>LinkedIn</h4>
+<p>Hendro Kartono Bhakti</p>
+</div>
+</a>
+
+<a href="https://instagram.com/hendro.kb" class="contact-card" target="_blank">
+<div class="contact-icon">
+<i class="fab fa-instagram"></i>
+</div>
+<div class="contact-info">
+<h4>Instagram</h4>
+<p>@hendro.kb</p>
+</div>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-content">
+<div class="footer-logo">Hendro.dev</div>
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+<p class="footer-copyright">© 2026 Hendro Kartono Bhakti. All rights reserved.</p>
+</div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:1000,
+once:true,
+offset:100
+});
+</script>
+
+</body>
+</html>
+
